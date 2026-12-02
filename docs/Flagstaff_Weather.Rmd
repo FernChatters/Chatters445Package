@@ -1,0 +1,23 @@
+---
+title: "Flagstaff_Weather"
+author: "Fern Chatters"
+date: '`r Sys.Date()`'
+output: pdf_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r}
+library(Chatters445Package)
+```
+
+```{r}
+ggplot(data = Flagstaff_Weather, aes(x = DATE, y = PRCP)) +
+  geom_point() +
+  labs(title = "Daily Precipitation in Flagstaff, AZ over Time",
+       x = "Date", y = "Precipitation (inches)")
+```
+
+
